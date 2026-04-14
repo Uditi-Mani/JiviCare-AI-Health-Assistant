@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JiviCare Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>📊 Health Dashboard</h1>
+    </header>
+
+    <main>
+        <div class="card">
+            <h3>Last Prediction</h3>
+            <p id="disease">No prediction yet</p>
+        </div>
+
+        <div class="card">
+            <h3>Risk Level</h3>
+            <p id="risk">0%</p>
+        </div>
+    </main>
+
+    <script>
+        let disease = localStorage.getItem("disease");
+        let risk = localStorage.getItem("risk");
+
+        if(disease) document.getElementById("disease").innerText = disease;
+        if(risk) document.getElementById("risk").innerText = risk + "%";
+    </script>
+</body>
+</html>

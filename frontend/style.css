@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(120deg,#89f7fe,#66a6ff);
+    margin:0;
+    padding:0;
+}
+
+header {
+    background:#2b7cff;
+    color:white;
+    padding:30px;
+}
+
+h1,h2,h3 {
+    margin:10px;
+}
+
+textarea {
+    width:400px;
+    height:100px;
+    padding:10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    font-size:16px;
+}
+
+button {
+    padding:12px 25px;
+    margin:10px;
+    border:none;
+    border-radius:8px;
+    background:#2b7cff;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover {
+    background:#145dbf;
+}
+
+.hero {
+    margin-top:50px;
+}
+
+.card {
+    background:white;
+    width:300px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
