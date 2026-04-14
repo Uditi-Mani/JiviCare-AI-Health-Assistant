@@ -1,29 +1,32 @@
-# JiviCare - AI Health Assistant
+# 🩺 JiviCare AI Health Assistant
 
-## Problem
-People struggle to understand early health symptoms.
+An AI-powered healthcare web application that predicts possible diseases based on user symptoms.
 
-## Solution
-JiviCare predicts possible disease risk using AI
-and provides voice-based assistance.
+## 🚀 Features
+- Symptom-based disease prediction
+- Flask AI backend
+- Interactive Web UI
+- Dashboard for health monitoring
 
-## Features
-- Voice Input
-- AI Disease Prediction
-- Flask Backend API
-- Machine Learning Model
-- Speech Response
+## 🧠 Tech Stack
+- Frontend: HTML, CSS, JavaScript
+- Backend: Flask (Python)
+- Machine Learning: Scikit-learn
 
-## Tech Stack
-HTML, CSS, JavaScript
-Python, Flask
-Scikit-learn
+## ⚙️ Run Locally
 
-## How to Run
-1. Run backend
-2. Open index.html
+### Backend
+python app.py
 
-## Future Work
-- Deep Learning model
-- Doctor consultation
-- Mobile app
+### Frontend
+Open index.html in browser
+
+## 🔮 Future Improvements
+- NLP symptom extraction
+- Voice assistant
+- Deep learning models
+- AI chat assistant
+
+---
+
+Built by **Uditi Mani**
