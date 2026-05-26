@@ -1,32 +1,49 @@
 <!DOCTYPE html>
 <html>
+
 <head>
-    <title>JiviCare Dashboard</title>
-    <link rel="stylesheet" href="style.css">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <header>
-        <h1>📊 Health Dashboard</h1>
-    </header>
 
-    <main>
-        <div class="card">
-            <h3>Last Prediction</h3>
-            <p id="disease">No prediction yet</p>
-        </div>
+<nav>
+  <h2>🩺 JiviCare AI</h2>
 
-        <div class="card">
-            <h3>Risk Level</h3>
-            <p id="risk">0%</p>
-        </div>
-    </main>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="predict.html">Predict</a>
+  </div>
+</nav>
 
-    <script>
-        let disease = localStorage.getItem("disease");
-        let risk = localStorage.getItem("risk");
+<h1 style="text-align:center; margin-top:40px;">
+  📊 Health Dashboard
+</h1>
 
-        if(disease) document.getElementById("disease").innerText = disease;
-        if(risk) document.getElementById("risk").innerText = risk + "%";
-    </script>
+<div class="dashboard">
+
+  <div class="dashboard-card">
+      <h3>Predicted Disease</h3>
+      <p id="disease"></p>
+  </div>
+
+  <div class="dashboard-card">
+      <h3>Risk Level</h3>
+      <p id="risk"></p>
+  </div>
+
+</div>
+
+<script>
+
+document.getElementById("disease").innerText =
+    localStorage.getItem("disease") || "No Data";
+
+document.getElementById("risk").innerText =
+    (localStorage.getItem("risk") || "0") + "%";
+
+</script>
+
 </body>
 </html>

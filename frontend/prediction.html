@@ -1,23 +1,39 @@
 <!DOCTYPE html>
 <html>
+
 <head>
-    <title>JiviCare Prediction</title>
-    <link rel="stylesheet" href="style.css">
+  <title>Prediction</title>
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <header>
-        <h1>Symptom Checker</h1>
-    </header>
 
-    <main>
-        <textarea id="symptom" placeholder="Example: fever, cough, headache"></textarea><br>
-        <button onclick="predict()">Predict Disease</button>
+<nav>
+  <h2>🩺 JiviCare AI</h2>
 
-        <div id="result"></div>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="dashboard.html">Dashboard</a>
+  </div>
+</nav>
 
-        <a href="dashboard.html"><button class="main-btn">Go to Dashboard</button></a>
-    </main>
+<div class="predict-box">
 
-    <script src="app.js"></script>
+    <h1>AI Disease Prediction</h1>
+
+    <textarea
+      id="symptom"
+      placeholder="Describe your symptoms..."></textarea>
+
+    <button onclick="predict()">
+      Analyze Symptoms
+    </button>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="app.js"></script>
+
 </body>
 </html>
